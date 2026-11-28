@@ -30,6 +30,10 @@ export default function PrivacyPage() {
         sign-in. The registered office for We3Care Services Limited is Suite
         132, Challenge House, 616 Mitcham Road, Croydon, CR0 3AA.
       </p>
+      <p>
+        The pictures are illustrations made for the brand. They are not records
+        of real visits, and they are not used to identify a person.
+      </p>
     </main>
   );
 }

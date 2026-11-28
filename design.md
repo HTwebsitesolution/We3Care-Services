@@ -1,58 +1,75 @@
-# We3Care Services — proposed direction
+# We3Care Services — design
 
-Status: revised after independent review, awaiting approval. Not a locked system. The earlier homepage is preserved at `/original`.
+Status: complete private preview, ready for visual evaluation and client approval. Not cleared for public launch. The earlier homepage remains at `/original`.
 
 ## Who it is for
 
-Adults arranging support for themselves, family carers, and social workers or commissioners. Many will be anxious, unfamiliar with care language, or using a keyboard or screen reader. The page has to be dignified and plain.
+Adults arranging support for themselves, family members and friends, and social workers or commissioners. The pages stay in ordinary words. The same front door serves all three, without a medical record.
 
-The offer is support at home that leaves the person's own day intact. The primary action is `Discuss your care needs`. The second is `Explore our services`.
+The offer is support at home that leaves the person's own day intact. The primary action is Discuss your care needs. The second is Explore our services.
 
 ## Personality
 
-Calm, direct, and adult. The promise is Support, Empower, Thrive. The headline is the one asked for after review: Your life. Your choices. Care that respects both. "The day stays yours" stayed too far from the enquiry. Hallmark treats two short fragments as a habit; this correction asks for them, so the headline follows the correction.
+Warm, competent, and adult. The brand promise is Support, Empower, and Thrive, written as three sentences about the day, the choices, and company. The headline is:
 
-This is not a luxury editorial layout, a charity campaign, or a care marketplace. Forest and gold come from the supplied logo, sampled on 28 November 2026: forest `#0c561f`, gold `#d8a32d`. Gold is a rule and a marker, never small text. Gold on white is about 2.3:1. Gold on forest is about 3.9:1, so it is limited to a thick decorative rule.
+Your life.
+Your choices.
+Care that respects both.
 
-## Type and chrome
+This is a British care brand, not a luxury editorial layout, a charity campaign, or a care marketplace. Forest and gold come from the supplied logo, sampled on 28 November 2026. The suggested forest `#104B35` was not used, because the logo and the illustrated uniforms are the yellower green `#0c561f`. Putting a second green beside the mark would split the brand. Gold `#d8a32d` is a short rule only. It is about 2.1:1 on ivory, so it is never text.
 
-Display: Piazzolla, 500 to 700, set much larger in the hero. Body and controls: Atkinson Hyperlegible, 400 and 700, at 18px. Both are free to use.
-
-The header is paper, because the logo is drawn on white. A forest header would turn the mark into a sticker or collapse the white gaps in the symbol. The header lockup is the emblem and the We3Care wordmark, cropped from the supplied file, with SERVICES and the tagline left for the footer. The footer uses the full supplied logo.
-
-The primary control is a solid forest rectangle. On the forest hero it reverses to paper, so it stays the solid button. The second action is an underlined link. There is no arrow on it.
-
-Navigation in this preview is Services, How care begins, Contact, and the primary action. Further pages wait for approval. Links that exist all go somewhere.
-
-## Photography
-
-The revised homepage uses four labelled Pexels photographs as stand-ins. They are not We3Care clients, staff or homes. The coordinated briefs for the set that should replace them are in `PHOTOGRAPHY-BRIEFS.md`. No paid image API was called.
-
-The current stand-ins are mostly white European adults. That is a gap, not a decision about who We3Care supports. The briefs ask for a wider range of ages and ethnicities in British homes.
-
-## What the references changed
-
-The Good Care Group puts trust in badges, a phone number and a smiling outdoor photograph, and the headline sits below the picture. Elder uses a split hero, four claim-cards, reviews and awards. Dimensions speaks in the person's own voice and separates families from commissioners.
-
-Taken: say what the support is in ordinary words, and give families and professionals the same front door without mixing in a record. The review board supplied later asks for a photographic hero, varied service compositions, and a visible care journey. That correction replaces the earlier refusal of a photographic hero. Refused: rating walls, prices, review counts, identical cards, and any voice copied from those brands. We3Care has no rating, no phone number and no reviews to show.
-
-## Hallmark, where it disagreed
-
-Hallmark's custom notes treat a green healthcare palette, and a typeset wordmark, as things to avoid. The brief and the logo win. The interface does not redraw We3Care in a webfont. The forest is the sampled logo green, not a generic medical green chosen from habit.
-
-The first screen keeps to a headline, one sentence and the actions. The service detail below is there because a family has to understand the offer. That is a landing page doing its job, not a poster.
-
-## Tokens
+## Colour
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--forest` | `#0c561f` | Hero, primary button, respite band, professional panel |
-| `--forest-deep` | `#083916` | Live-in panel, focus ring on paper |
-| `--ink` | `#14241a` | Body text |
-| `--paper` | `#f3f6f1` | Page ground, text on forest |
-| `--gold` | `#d8a32d` | Short rules only. Never small text |
+| `--forest` | `#0c561f` | Logo green. Headings, the primary button, the live-in panel, the respite band, focus |
+| `--forest-deep` | `#083916` | Button hover and active |
+| `--ivory` | `#faf7f0` | Page ground and text on forest |
+| `--sage` | `#d4e1d4` | Preview bar, principles, journey band, side panels |
+| `--ink-warm` | `#23322b` | Body text |
+| `--gold` | `#d8a32d` | Rules only |
 | `--danger` | `#8c1d1d` | Form errors |
 
-## Skills loaded for this direction
+Ivory and sage carry the welcome. Forest is used where the brand needs to speak: the mark, headings, one or two panels, and the button. Large fields of saturated green are not the page ground.
 
-AdZenMedia Website Design Standard v2.0.1: the skill file, art direction, visual references, visual assets, workflow, and quality. Hallmark was used as a check: brand truth, the custom-direction notes, the font lists, and the floor. The AUREN benchmark was not loaded. No other client's visual system was copied.
+Measured contrast on the rendered homepage: body 12.56:1, forest heading on ivory 8.29:1, ivory button label on forest 8.29:1, sage preview bar 9.93:1. Forest on sage is 6.56:1.
+
+## Type
+
+Display: Fraunces, 500 to 700. Body and controls: Atkinson Hyperlegible, 400 and 700, at 18px. Both are free to use. Piazzolla remains only on `/original`.
+
+Headings use a tighter line height and `text-wrap: balance`. The hero keeps the three lines, with a gold rule under the third. The interface does not repeat Support · Empower · Thrive as a slogan. Those middle dots exist in the logo file.
+
+## Chrome
+
+The header is ivory, with the supplied lockup recolored so its near-white ground matches the page. The original logo files are unchanged. Navigation is About, Services, How care begins, Contact, and the primary action. On a narrow screen the links sit behind a Menu button. Escape closes it. The current page is underlined.
+
+A sage bar above the header says this is a private preview, that registration and a public contact route are still being confirmed, and that the form does not send an enquiry.
+
+The footer carries the full logo, the Companies House identity, the CQC sentence, and the illustration disclosure.
+
+## Photography
+
+Five coordinated illustrations, supplied in `brand-imagery`, are the only scenes on the current site. They are not photographs of We3Care clients, colleagues, or premises. Uniforms drawn into three of them are not evidence of staff, training, or capacity. Each figure has a caption that says so. Public use still needs the client's approval.
+
+Placement:
+
+- Human Connection is the homepage hero. The quiet space is on the left and the two people are on the right. An ivory scrim keeps the forest headline readable.
+- Everyday Independence is home care.
+- Independent Living is specialist support and the services index. It is a British garden, not a street outing.
+- Meaningful Companionship is companionship.
+- Planning Together is the care journey, on the homepage and on How care begins.
+
+Live-in care, supported living, respite, and night care are type-led. No illustration was stretched to cover a service it does not show.
+
+## Pages
+
+Home, About, Our services, seven service pages, How care begins, Contact, Privacy, and Accessibility. Supported living is a separate page and says it is not confirmed and not the same as live-in care. The enquiry collects a name, an email or telephone number, who is asking, an optional area, and an optional note. It does not ask for a diagnosis, medication, or a care history. Until a recipient is approved, a successful check stays in the browser and says that nothing was sent.
+
+## Hallmark, where it disagreed
+
+The logo green stays, against a generic ban on healthcare green and against the suggested `#104B35`. The word Empower stays, because it is one of the three brand words and the sentence under it says what it means. The service pages are longer than a landing-page word budget because they are the place a family or a commissioner reads the offer. A breadcrumb link, Our services, sits above each service title. The third hero line is the one accented line on the page. The stamp comment is the first line of `app/site.css`. `app/globals.css` is shared with the preserved prototype, so it does not carry that stamp.
+
+## Skills
+
+AdZenMedia Website Design Standard v2.0.1 set the workflow. Hallmark was the specialist check, not the art director. No other client's visual system was copied. No central skill file was edited. No paid API was called.

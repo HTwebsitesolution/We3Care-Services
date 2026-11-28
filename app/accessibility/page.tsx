@@ -20,8 +20,9 @@ export default function AccessibilityPage() {
         for reduced motion.
       </p>
       <p>
-        An easy-read version is not available yet. The photograph on the home
-        page is illustrative, and its description is in the text beside it.
+        An easy-read version is not available yet. The pictures are
+        illustrations. Each one has a description in the text, and a caption
+        that says it is not a We3Care client, colleague or home.
       </p>
       <p>
         Until an email address is published, write about a barrier to: We3Care

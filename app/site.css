@@ -1,0 +1,745 @@
+/* hallmark: theme custom · idea "Your life. Your choices. Care that respects both." · vibe "ivory room, one forest authority, gold as a short rule" · brand We3Care · faces Fraunces / Atkinson Hyperlegible */
+/* critique: the logo green stays, so the suggested #104B35 is not used beside the mark; gold is never text */
+/* waive: the logo file carries the promise with middle dots and SERVICES in capitals. The interface writes the three words as sentences. */
+
+body[data-site="current"] {
+  --font-warm: var(--font-warm-face), "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  background: var(--ivory);
+  color: var(--ink-warm);
+}
+
+body[data-site="current"] h1,
+body[data-site="current"] h2,
+body[data-site="current"] h3,
+body[data-site="current"] [id] {
+  scroll-margin-top: 6.4rem;
+}
+
+body[data-site="current"] h1,
+body[data-site="current"] h2,
+body[data-site="current"] h3 {
+  font-family: var(--font-warm);
+  font-weight: 600;
+  color: var(--forest);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+}
+
+body[data-site="current"] h1 {
+  max-width: 16ch;
+  font-size: clamp(2.7rem, 5vw, 4.4rem);
+  line-height: 1.02;
+}
+
+body[data-site="current"] h2 {
+  max-width: 18ch;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+}
+
+body[data-site="current"] h3 {
+  font-size: clamp(1.7rem, 2.4vw, 2.3rem);
+  max-width: 16ch;
+}
+
+body[data-site="current"] :focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 3px;
+}
+
+.w3-preview {
+  margin: 0;
+  background: var(--sage);
+  color: var(--ink-warm);
+  padding: 0.55rem 1rem;
+  text-align: center;
+  font-size: 0.98rem;
+}
+
+.w3-header {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  background: var(--ivory);
+  border-bottom: 2px solid var(--forest);
+}
+
+.w3-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 5.5rem;
+  padding-block: 0.45rem;
+}
+
+.w3-logo {
+  display: block;
+  line-height: 0;
+  flex: 0 0 auto;
+}
+
+.w3-logo img {
+  width: 10.5rem;
+  height: auto;
+}
+
+.w3-menu {
+  font: inherit;
+  color: var(--forest);
+  background: var(--ivory);
+  border: 2px solid var(--forest);
+  border-radius: 0.6rem;
+  min-height: 3rem;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+
+.w3-nav a {
+  color: var(--ink-warm);
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.w3-nav a.w3-button,
+.w3-nav a.w3-button:hover {
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+.w3-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.w3-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.w3-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.7rem 1.2rem;
+  background: var(--forest);
+  color: var(--ivory);
+  border: 2px solid var(--forest);
+  border-radius: 0.7rem;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.w3-button:hover,
+.w3-button:active {
+  background: var(--forest-deep);
+  border-color: var(--forest-deep);
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+.w3-button:focus-visible,
+.w3-live a:focus-visible {
+  outline-color: var(--ivory);
+}
+
+.w3-text-link {
+  color: var(--forest);
+  font-weight: 700;
+  text-underline-offset: 0.22em;
+  min-height: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.w3-hero {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: calc(100svh - 9.6rem);
+  overflow: clip;
+  background: var(--ivory);
+}
+
+.w3-hero-figure {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+.w3-hero-figure img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.w3-hero-figure figcaption {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 2;
+  max-width: 16rem;
+  margin: 0;
+  padding: 0.45rem 0.65rem;
+  background: var(--ivory);
+  color: var(--ink-warm);
+  font-size: 0.92rem;
+  border-radius: 0.45rem;
+}
+
+.w3-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--ivory) 94%, transparent) 0%,
+    color-mix(in srgb, var(--ivory) 86%, transparent) 26%,
+    color-mix(in srgb, var(--ivory) 22%, transparent) 48%,
+    transparent 64%
+  );
+}
+
+.w3-hero-copy {
+  position: relative;
+  z-index: 2;
+  padding-block: 2.2rem 2.6rem;
+}
+
+.w3-hero h1 {
+  max-width: 11ch;
+  color: var(--forest);
+  font-size: clamp(3rem, 5.2vw, 5.15rem);
+}
+
+.w3-hero h1 span {
+  display: block;
+}
+
+.w3-hero-resolve {
+  max-width: 14ch;
+  margin-top: 0.35rem;
+  font-size: 0.56em;
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.w3-hero h1::after {
+  content: "";
+  display: block;
+  width: 3.4rem;
+  height: 3px;
+  margin-top: 0.85rem;
+  background: var(--gold);
+}
+
+.w3-hero-copy > p {
+  max-width: 28rem;
+  margin-top: 1rem;
+  font-size: 1.25rem;
+}
+
+.w3-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.4rem;
+  margin-top: 1.3rem;
+}
+
+.w3-principles {
+  background: var(--sage);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.w3-principle-grid,
+.w3-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+  margin-top: 1.5rem;
+}
+
+.w3-principle-grid h3,
+.w3-audience-grid h3,
+.w3-paths h2 {
+  margin-bottom: 0.45rem;
+}
+
+.w3-band {
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.w3-band > .shell:first-child,
+.w3-about-head,
+.w3-index-head,
+.w3-service-head,
+.w3-journey-page > header,
+.w3-contact {
+  padding-top: clamp(2.4rem, 5vw, 4rem);
+}
+
+.w3-lede {
+  max-width: 40rem;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.w3-feature,
+.w3-begin-grid,
+.w3-service-grid,
+.w3-about-grid,
+.w3-contact-grid,
+.w3-enquire-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(1.4rem, 3vw, 3rem);
+  align-items: center;
+  margin-top: clamp(1.8rem, 4vw, 3rem);
+}
+
+.w3-feature-flip {
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+}
+
+.w3-feature img,
+.w3-begin img,
+.w3-service-figure img,
+.w3-special-figure img,
+.w3-index-figure img,
+.w3-journey-figure img {
+  display: block;
+  width: 100%;
+  height: 28rem;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.w3-feature figcaption,
+.w3-begin figcaption,
+.w3-service-figure figcaption,
+.w3-special-figure figcaption,
+.w3-index-figure figcaption,
+.w3-journey-figure figcaption {
+  margin-top: 0.5rem;
+  max-width: 42rem;
+  font-size: 0.95rem;
+}
+
+.w3-feature a,
+.w3-special a,
+.w3-begin a,
+.w3-night a,
+.w3-respite a,
+.w3-audience-grid a,
+.w3-paths a,
+.w3-related a,
+.w3-index-list a,
+.w3-service-head a {
+  color: var(--forest);
+  font-weight: 700;
+  text-underline-offset: 0.22em;
+}
+
+.w3-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 0.8rem;
+  margin-top: clamp(1.8rem, 4vw, 3rem);
+}
+
+.w3-live,
+.w3-night {
+  min-width: 0;
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  border-radius: 1rem;
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+}
+
+.w3-live {
+  background: var(--forest);
+  color: var(--ivory);
+}
+
+.w3-live h3,
+.w3-respite h3 {
+  color: var(--ivory);
+}
+
+.w3-live a {
+  color: var(--ivory);
+  font-weight: 700;
+  text-underline-offset: 0.22em;
+}
+
+.w3-night {
+  background: var(--sage);
+  box-shadow: inset 0 4px 0 var(--gold);
+}
+
+.w3-respite {
+  margin-top: 0.8rem;
+  background: var(--forest-deep);
+  color: var(--ivory);
+}
+
+.w3-respite .shell {
+  padding-block: clamp(1.6rem, 3vw, 2.4rem);
+  display: grid;
+  gap: 0.75rem;
+  max-width: 46rem;
+}
+
+.w3-respite a {
+  color: var(--ivory);
+}
+
+.w3-special {
+  padding-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.w3-special-copy {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 42rem;
+  margin-bottom: 1.2rem;
+}
+
+.w3-begin {
+  background: var(--sage);
+  padding-block: clamp(2.4rem, 5vw, 4rem);
+}
+
+.w3-begin ol,
+.w3-steps {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.w3-begin li,
+.w3-steps li {
+  min-width: 0;
+}
+
+.w3-steps {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.6rem;
+}
+
+.w3-steps li {
+  border-top: 3px solid var(--forest);
+  padding-top: 0.7rem;
+}
+
+.w3-steps span,
+.w3-index-list span {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-warm);
+  font-size: 1.8rem;
+  color: var(--forest);
+}
+
+body[data-site="current"] .w3-steps h2 {
+  font-size: 1.45rem;
+  line-height: 1.2;
+  max-width: none;
+  margin-bottom: 0.4rem;
+}
+
+.w3-audiences {
+  padding-block: clamp(2.4rem, 5vw, 4rem);
+}
+
+.w3-audience-grid article,
+.w3-paths article {
+  border-top: 3px solid var(--gold);
+  padding-top: 0.75rem;
+  display: grid;
+  gap: 0.45rem;
+  align-content: start;
+}
+
+.w3-enquire {
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.w3-index-list {
+  list-style: none;
+  margin: 1.5rem auto 0;
+  padding: 0;
+}
+
+.w3-index-list li {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding-block: 1.15rem;
+  border-top: 1px solid var(--sage);
+}
+
+.w3-index-list h2 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  max-width: none;
+}
+
+.w3-index-close,
+.w3-service .w3-prose .w3-button {
+  margin-top: 0.4rem;
+}
+
+.w3-index-close {
+  padding-bottom: 3rem;
+}
+
+.w3-service-figure,
+.w3-index-figure,
+.w3-journey-figure {
+  margin-top: 1.4rem;
+}
+
+.w3-service-head a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.w3-service-head a:hover,
+.w3-kicker a:hover {
+  text-decoration: underline;
+}
+
+.w3-prose,
+.w3-covers {
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+}
+
+.w3-covers {
+  background: var(--sage);
+  border-radius: 1rem;
+  padding: 1.3rem 1.3rem 1.5rem;
+}
+
+.w3-covers ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.w3-related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.4rem;
+  padding-block: 1.5rem 3rem;
+}
+
+.w3-facts {
+  background: var(--sage);
+  border-radius: 1rem;
+  padding: 1.3rem;
+  display: grid;
+  gap: 0.7rem;
+  align-content: start;
+}
+
+.w3-about-grid {
+  align-items: start;
+  padding-bottom: 1rem;
+}
+
+.w3-paths {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+
+.w3-contact-grid {
+  align-items: start;
+  padding-bottom: 4rem;
+}
+
+.w3-journey-page {
+  padding-bottom: 1rem;
+}
+
+.w3-missing {
+  padding-block: 4rem 5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.w3-footer {
+  background: var(--ivory);
+  color: var(--ink-warm);
+  border-top: 3px solid var(--forest);
+  padding-block: 2.4rem 2rem;
+}
+
+.w3-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 0.6fr);
+  gap: 1.5rem 2rem;
+  align-items: start;
+}
+
+.w3-footer-logo {
+  width: 9.5rem;
+  height: auto;
+}
+
+.w3-footer a {
+  color: var(--forest);
+  display: block;
+  margin-top: 0.35rem;
+  text-underline-offset: 0.18em;
+}
+
+.w3-footer p {
+  margin-top: 0.8rem;
+}
+
+.w3-footer p:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 860px) {
+  .w3-menu {
+    display: none;
+  }
+
+  .w3-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+  }
+}
+
+@media (max-width: 1100px) and (min-width: 860px) {
+  .w3-logo img {
+    width: 8.6rem;
+  }
+
+  .w3-nav {
+    gap: 0.75rem;
+  }
+
+  .w3-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 860px) {
+  .w3-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 859px) {
+  .w3-logo img {
+    width: 8.4rem;
+  }
+
+  .w3-header-bar {
+    min-height: 4.8rem;
+  }
+
+  .w3-nav:not([data-open]) {
+    display: none;
+  }
+
+  .w3-nav[data-open] {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 7;
+    background: var(--ivory);
+    padding: 0.4rem 1rem 1rem;
+    border-bottom: 3px solid var(--forest);
+  }
+
+  .w3-nav[data-open] a {
+    padding-block: 0.65rem;
+  }
+
+  .w3-hero {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    align-items: stretch;
+  }
+
+  .w3-hero-figure {
+    position: relative;
+    inset: auto;
+  }
+
+  .w3-hero-figure img {
+    height: 13.5rem;
+  }
+
+  .w3-hero-figure figcaption {
+    position: static;
+    max-width: none;
+    border-radius: 0;
+  }
+
+  .w3-hero-scrim {
+    display: none;
+  }
+
+  .w3-hero-copy {
+    padding-bottom: 2rem;
+  }
+
+  .w3-feature,
+  .w3-feature-flip,
+  .w3-pair,
+  .w3-begin-grid,
+  .w3-service-grid,
+  .w3-about-grid,
+  .w3-contact-grid,
+  .w3-enquire-grid,
+  .w3-principle-grid,
+  .w3-audience-grid,
+  .w3-footer-grid,
+  .w3-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .w3-feature-flip figure,
+  .w3-begin-grid figure {
+    order: -1;
+  }
+
+  .w3-feature img,
+  .w3-begin img,
+  .w3-service-figure img,
+  .w3-special-figure img,
+  .w3-index-figure img,
+  .w3-journey-figure img {
+    height: 18rem;
+  }
+
+  .w3-live,
+  .w3-night {
+    border-radius: 1rem;
+  }
+}

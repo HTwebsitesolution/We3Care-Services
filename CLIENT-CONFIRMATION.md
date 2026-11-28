@@ -27,9 +27,22 @@ Questions still needed before anything below is published as fact. Checked 28 No
 14. Confirm which of these are in scope: dementia, Parkinson's, physical disabilities, learning disabilities.
 15. What, if anything, may be said about DBS checks, qualifications, training, or experience? None of that is evidenced. The company was incorporated on 31 October 2026, so the site must not imply a long trading history.
 16. Are there prices, response times, opening hours, awards, partnerships, memberships, or testimonials you want published? None were supplied, and none will be invented.
-17. Do you have photographs of real visits, homes or colleagues that you have permission to use? The revised preview uses four labelled Pexels stand-ins. They are not We3Care people or homes. The set that should replace them is specified in `PHOTOGRAPHY-BRIEFS.md`. No paid image API was called.
+17. Do you approve public use of the five illustrations now on the preview? They are AI-generated scenes, not photographs of We3Care clients, colleagues, or premises. Three of them include a drawn uniform. That uniform is not evidence of staff, training, or capacity. The masters are in `brand-imagery` and are unchanged. The earlier Pexels stand-ins remain only on `/original`. No paid image API was called. Public use is not approved until you say so.
 
 ## Before go-live
 
 18. Approve the privacy notice, retention, and the ICO registration position.
 19. Approve an accessibility contact. Until an email exists, the preview gives the postal address.
+
+## Launch requirements
+
+The preview must stay private until each of these is decided. `noindex` is not access protection.
+
+- Confirm the company identity in question 1 may be published, and decide question 2 on naming any person.
+- Confirm CQC status, regulated activities, and the real visiting area. Do not publish another provider's registration.
+- Confirm which services will actually be offered. Supported living is not live-in care, and the page says it is not confirmed. Nights, medication, catheter care, and end-of-life support stay qualified until you approve the wording.
+- Approve the five illustrations for public use, including the drawn uniforms.
+- Provide a telephone number and email only if they may be published. None are invented on the site.
+- Name the secure place enquiries should be delivered, the privacy contact, and the ICO position. Until then the form must stay in demonstration mode and must keep saying that nothing was sent.
+- Do not add testimonials, prices, response times, staff profiles, years of experience, or client numbers unless you supply them.
+- Remove the preview bar and the noindex rule only when the items above are approved. A public host still needs a real access control if the preview must stay private.

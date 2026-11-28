@@ -1,6 +1,7 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 
 type Errors = {
   name?: string;
@@ -8,13 +9,23 @@ type Errors = {
   role?: string;
 };
 
-export function EnquiryForm() {
+const roles = [
+  "Myself",
+  "A family member or friend",
+  "A social worker",
+  "A commissioner or other professional",
+] as const;
+
+export function EnquiryForm({ initialRole = "" }: { initialRole?: string }) {
+  const roleValue = roles.includes(initialRole as (typeof roles)[number]) ? initialRole : "";
+  const pathname = usePathname();
+  const current = !pathname.startsWith("/original");
+  const formRef = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState("");
 
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
+  function validate(form: HTMLFormElement) {
+    const data = new FormData(form);
     const name = String(data.get("name") ?? "").trim();
     const email = String(data.get("email") ?? "").trim();
     const telephone = String(data.get("telephone") ?? "").trim();
@@ -39,7 +50,17 @@ export function EnquiryForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate>
+    <form
+      ref={formRef}
+      id="enquiry"
+      method="post"
+      action="/contact"
+      noValidate
+      onSubmit={(event: FormEvent<HTMLFormElement>) => {
+        event.preventDefault();
+        validate(event.currentTarget);
+      }}
+    >
       <p className="hint" id="enquiry-hint">
         Please do not include diagnoses, medication or a care history. A few
         lines about the day you want support with is enough.
@@ -60,11 +81,11 @@ export function EnquiryForm() {
       </div>
       <div className="field">
         <label htmlFor="role">I am enquiring as</label>
-        <select id="role" name="role" defaultValue="" aria-invalid={Boolean(errors.role)} aria-describedby={errors.role ? "role-error" : undefined}>
+        <select id="role" name="role" defaultValue={roleValue} aria-invalid={Boolean(errors.role)} aria-describedby={errors.role ? "role-error" : undefined}>
           <option value="">Please choose</option>
-          <option>Myself</option>
-          <option>A family member or friend</option>
-          <option>A social worker, commissioner or other professional</option>
+          {roles.map((role) => (
+            <option key={role}>{role}</option>
+          ))}
         </select>
         {errors.role ? <p className="field-error" id="role-error">{errors.role}</p> : null}
       </div>
@@ -76,7 +97,14 @@ export function EnquiryForm() {
         <label htmlFor="message">What would you like to discuss?</label>
         <textarea id="message" name="message" aria-describedby="enquiry-hint" />
       </div>
-      <button className="button" type="submit">
+      <button
+        className={current ? "w3-button" : "button"}
+        type="submit"
+        onClick={(event) => {
+          event.preventDefault();
+          if (formRef.current) validate(formRef.current);
+        }}
+      >
         Discuss your care needs
       </button>
       {status ? (
