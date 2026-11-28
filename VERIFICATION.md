@@ -6,6 +6,8 @@ This is a private development preview. `noindex` is set in the page metadata, an
 
 ## What was measured
 
+The figures in this first section are from the build before the readability refinement. The section “Readability refinement” replaces them where the two differ.
+
 Production typecheck: `npx tsc --noEmit` completed with no errors. The production build's own type and lint pass is recorded below. There is no separate ESLint script in `package.json`.
 
 Routes, all HTTP 200 from the local server: `/`, `/about`, `/services`, `/services/home-care`, `/services/live-in-care`, `/services/supported-living`, `/services/respite-care`, `/services/night-care`, `/services/companionship`, `/services/specialist-support`, `/how-care-begins`, `/contact`, `/privacy`, `/accessibility`, `/original`, `/robots.txt`.
@@ -25,6 +27,22 @@ Reduced motion: with `prefers-reduced-motion: reduce`, the button's transition i
 Images: the hero WebP and the first home-care image loaded immediately. Companionship, Independent Living, and Planning Together are lazy and were incomplete until scrolled into view, then complete. The header logo is decorative inside a link named We3Care home. The footer logo is named.
 
 Enquiry, after React had hydrated, with a real click on the form button: an empty form stays on `/contact` and shows "Enter your name.", "Add an email address or a telephone number.", and "Tell us who is enquiring." A completed check stays on `/contact` with an empty query string and the status "Nothing was sent." `/contact?as=family` preselects "A family member or friend". Nothing is transmitted.
+
+## Readability refinement
+
+Measured after the approved direction was kept and the contrast defect was corrected.
+
+Live-in heading, paragraph and link on forest: 8.29:1. Respite heading, paragraph and link on the deeper forest: 12.21:1. Night heading on sage: 6.56:1. Night paragraph on sage: 9.93:1. Body text: 12.56:1 at 20px. Navigation link: 12.56:1 at 18px. Button: 8.29:1. Preview bar: 9.93:1. Footer headings: 8.29:1. Captions: 12.56:1 at 17px.
+
+Hero at 1440×900: heading top 326px, primary button bottom 751px, inside the viewport. At 390×844 the primary button runs from 768px to 827px, so the whole control is on the first screen.
+
+Keyboard order from the top of the homepage, using Chrome key events: Skip to content, We3Care home, About, Services, How care begins, Contact, Discuss your care needs. Each stop showed a solid 3px outline. On a 390px screen, Space opens the menu and Escape closes it.
+
+Overflow from element rectangles at 320, 375, 768, 1024 and 1440 across all current routes: one services-page link crossed a 320px viewport before the index list was allowed to stack. After that change, the 320px services page had no crossing element.
+
+An empty enquiry stays on `/contact` and shows the three missing-field messages. A completed check stays on `/contact` with no query string and begins “Nothing was sent.” Reduced motion sets the button transition to 0s.
+
+All fourteen current routes returned HTTP 200.
 
 ## One refinement pass
 
@@ -54,7 +72,7 @@ No floor fail was hidden by turning the checker off. The fails above were left i
 
 ## Build
 
-`npx next build` completed with exit code 0. Next.js 15.5.29 compiled, then linted and typechecked, and generated 19 static pages. Shared JavaScript is 103 kB. The homepage first load is 108 kB. Contact is server-rendered. The seven service pages are static. `/robots.txt` is included.
+`npx next build` was run again after the readability refinement. Next.js 15.5.29 compiled, linted and typechecked, and generated 19 static pages. Shared JavaScript is 103 kB. The homepage first load is 108 kB. Contact is server-rendered. The seven service pages are static. `/robots.txt` is included. `npx tsc --noEmit` also completed with no errors. There is no separate ESLint script.
 
 ## Local performance
 

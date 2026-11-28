@@ -57,6 +57,7 @@ export function SiteFooter() {
           height={1500}
         />
         <div>
+          <h2>Company</h2>
           <p>
             We3Care Services Limited
             <br />
@@ -65,21 +66,9 @@ export function SiteFooter() {
             Company number 17554343. Registered in England and Wales.
             Incorporated 31 October 2026.
           </p>
-          <p>
-            Personal care is regulated in England. Care Quality Commission
-            registration will be published here when it is in place. Until
-            then, this site describes the support We3Care intends to offer. It
-            is a private preview, not an open service.
-          </p>
-          <p>
-            The scenes on this website are illustrations made for We3Care.
-            They are not photographs of clients, colleagues or premises. A
-            uniform in an illustration is not evidence of staff, training or
-            capacity. Public use of these pictures still needs the client’s
-            approval before launch.
-          </p>
         </div>
         <nav aria-label="Services">
+          <h2>Services</h2>
           <a href="/services">All services</a>
           {services.map((service) => (
             <a key={service.slug} href={`/services/${service.slug}`}>
@@ -87,13 +76,35 @@ export function SiteFooter() {
             </a>
           ))}
         </nav>
-        <nav aria-label="Company">
+        <nav aria-label="Useful links">
+          <h2>Useful links</h2>
           <a href="/about">About</a>
           <a href="/how-care-begins">How care begins</a>
           <a href="/contact">Contact</a>
           <a href="/privacy">Privacy</a>
           <a href="/accessibility">Accessibility</a>
         </nav>
+        <div className="w3-footer-notes">
+          <div>
+            <h2>Registration</h2>
+            <p>
+              Personal care is regulated in England. Care Quality Commission
+              registration will be published here when it is in place. Until
+              then, this site describes the support We3Care intends to offer.
+              It is a private preview, not an open service.
+            </p>
+          </div>
+          <div>
+            <h2>About the pictures</h2>
+            <p>
+              The scenes on this website are illustrations made for We3Care.
+              They are not photographs of clients, colleagues or premises. A
+              uniform in an illustration is not evidence of staff, training or
+              capacity. Public use of these pictures still needs the client’s
+              approval before launch.
+            </p>
+          </div>
+        </div>
       </div>
     </footer>
   );

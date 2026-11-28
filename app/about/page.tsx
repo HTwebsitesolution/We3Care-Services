@@ -12,35 +12,34 @@ export default function AboutPage() {
   return (
     <main id="content" className="w3-about">
       <header className="shell w3-about-head">
-        <h1>A care company at the start of its work</h1>
+        <h1>Care that starts with the person</h1>
         <p className="w3-lede">
-          We3Care Services Limited exists to support adults at home without
-          taking the day away from them. The promise is support, the power to
-          choose, and a life that still has room to thrive.
+          We3Care supports adults at home without taking the day away from
+          them. The promise is practical help, room to choose, and a life that
+          still has company in it.
         </p>
       </header>
       <div className="shell w3-about-grid">
         <div className="w3-prose">
           <p>
-            The company was incorporated on 31 October 2026. Company number
-            17554343. The registered office is Suite 132, Challenge House, 616
-            Mitcham Road, Croydon, CR0 3AA. Those facts are published by
-            Companies House. They are not a care licence, a rating, or a
-            history of visits.
+            We3Care is a new company. This website is a private preview of the
+            support it intends to offer: home care, live-in care, respite,
+            night care, companionship, and specialist support. The company
+            facts beside this page come from Companies House. They are not a
+            care licence, a rating, or a history of visits.
           </p>
           <p>
-            This website is a private preview of the support We3Care intends to
-            offer: home care, live-in care, respite, night care, companionship,
-            and specialist support for particular lives. Personal care in
-            England is regulated. Care Quality Commission registration will be
-            published here when it is in place. Until then, nothing on these
-            pages should be read as an open, registered service.
+            Personal care in England is regulated. Care Quality Commission
+            registration will be published here when it is in place. Until
+            then, these pages describe an intention. They are not an open,
+            registered service.
           </p>
           <p>
             You will not find testimonials, star ratings, years of experience
-            or a list of staff. They have not been supplied, and they will not
-            be invented. The people in the pictures are illustrations. A logo
-            on a polo shirt in those pictures is part of the drawing.
+            or a list of staff. None have been supplied, and none will be
+            invented. The people in the pictures are illustrations. A logo on
+            a shirt in those pictures is part of the drawing, not evidence of
+            a current team.
           </p>
           <p>
             <Link className="w3-button" href="/contact">
@@ -59,7 +58,7 @@ export default function AboutPage() {
       </div>
       <section className="w3-principles" aria-labelledby="principles-title">
         <div className="shell">
-          <h2 id="principles-title">Three words, used as a standard</h2>
+          <h2 id="principles-title">Our promise to you</h2>
           <div className="w3-principle-grid">
             <article>
               <h3>Support</h3>

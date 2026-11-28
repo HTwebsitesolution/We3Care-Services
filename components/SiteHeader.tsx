@@ -61,11 +61,17 @@ export function SiteHeader() {
               aria-label="Primary"
               data-open={open ? "true" : undefined}
             >
-              {links.map((link) => (
-                <a key={link.href} href={link.href} onClick={() => setOpen(false)} aria-current={pathname === link.href ? "page" : undefined}>
-                  {link.label}
-                </a>
-              ))}
+              {links.map((link) => {
+                const current =
+                  link.href === "/services"
+                    ? pathname === "/services" || pathname.startsWith("/services/")
+                    : pathname === link.href;
+                return (
+                  <a key={link.href} href={link.href} onClick={() => setOpen(false)} aria-current={current ? "page" : undefined}>
+                    {link.label}
+                  </a>
+                );
+              })}
               <a className="w3-button" href="/contact" onClick={() => setOpen(false)}>
                 Discuss your care needs
               </a>

@@ -25,7 +25,7 @@ export function ServicePage({ service }: { service: Service }) {
           {service.paragraphs.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
-          <p>{service.limit}</p>
+          <p className="w3-limit">{service.limit}</p>
           <p>
             <Link className="w3-button" href="/contact">
               Discuss your care needs

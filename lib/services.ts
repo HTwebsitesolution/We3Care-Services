@@ -47,7 +47,7 @@ export const services: Service[] = [
     lede: "A care worker lives in your home, so the support can stretch across the day and the night.",
     paragraphs: [
       "Live-in care is for a household where visits are no longer enough. A care worker lives in the home you already have. You keep your kitchen, your visitors and your timings. The house stays yours.",
-      "This is not the same thing as supported living. Supported living usually means a tenancy of your own, with support arranged alongside it. The notes We3Care is working from describe a care worker in the person’s current home. They do not describe a tenancy, shared housing, or housing separated from the support.",
+      "This is not supported living. Supported living usually means a tenancy of your own, with support arranged alongside it. We3Care’s current plans describe a care worker in the person’s present home. They do not describe a tenancy, shared housing, or housing kept separate from the support.",
     ],
     covers: [
       "Support across the day in your own home",
@@ -67,10 +67,10 @@ export const services: Service[] = [
     slug: "supported-living",
     title: "Supported living",
     nav: "Supported living",
-    lede: "A different arrangement from live-in care, and not one this site can offer yet.",
+    lede: "Your own tenancy, with support alongside it. This is not live-in care, and it is not confirmed.",
     paragraphs: [
-      "Supported living usually means you hold your own tenancy, and support is arranged alongside that home. Live-in care means a care worker lives in the home you already have. The two are often spoken of as if they were one service. They are not.",
-      "We3Care’s working notes describe a care worker in the person’s current home. They do not describe tenancies, shared housing, or a landlord. Until that model is confirmed, this page is here so families and professionals can see the difference, and so nobody is offered the wrong thing under the wrong name.",
+      "Supported living usually means you hold your own tenancy, and support is arranged alongside that home. Live-in care means a care worker lives in the home you already have. People often use the two names for one thing. They are not the same.",
+      "If a tenancy with support beside it is what you need, tell us. We will say plainly if We3Care cannot arrange it. Until that model is confirmed, this page exists so families and professionals can see the difference, and so nobody is offered the wrong thing under the wrong name.",
     ],
     covers: [
       "Tell us if a tenancy with support alongside it is what you need",
@@ -157,11 +157,11 @@ export const services: Service[] = [
     slug: "specialist-support",
     title: "Specialist care and support",
     nav: "Specialist support",
-    lede: "The same home, with more attention to a particular life.",
+    lede: "Support shaped around your life, in the home you already know.",
     image: "independent-living",
     imagePosition: "32% center",
     paragraphs: [
-      "Some lives need the people around them to understand a condition, a disability, or the last stretch of time at home. The aim is still a familiar day: the chair you like, the meal you eat, the person you want to see.",
+      "Some people need the care around them to understand a condition, a disability, or the last stretch of time at home. The aim is still a familiar day: the chair you like, the meal you eat, the person you want to see.",
       "We3Care can talk about support shaped around dementia, Parkinson’s, a physical disability, a learning disability, or being at home towards the end of life. That list is the scope of the conversation. It is not a claim that every clinical task is already in place.",
     ],
     covers: [

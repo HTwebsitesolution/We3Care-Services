@@ -12,23 +12,23 @@ export const metadata: Metadata = {
 const steps = [
   {
     title: "An initial conversation",
-    text: "You, a family member, or a professional tells us what a good day looks like. No medical record is needed to start.",
+    text: "You, a family member, or a professional tells us what a good day looks like. You do not need a medical record to start.",
   },
   {
     title: "Understanding the person",
-    text: "We listen for preferences as well as tasks. What time the day begins. Who matters. What should stay in the person’s own hands.",
+    text: "We listen for what matters, not only for tasks. When the day begins. Who you want to see. What should stay in your own hands.",
   },
   {
-    title: "Saying whether we can help",
-    text: "We say plainly if the support being asked for is something We3Care can provide. If it is not, we say that too.",
+    title: "A clear answer",
+    text: "We say honestly whether the support you are asking for is something We3Care can provide. If it is not, we say that too.",
   },
   {
     title: "A personalised plan",
-    text: "Where support can go ahead, the plan names the help, the home, and the decisions that stay with the person. Permissions and registration have to be in place first.",
+    text: "Where we can help, the plan names the support, the home, and the decisions that stay with the person. Care starts only when that plan is agreed and We3Care is permitted to provide it.",
   },
   {
     title: "Reviewing it over time",
-    text: "A plan is not filed and forgotten. It is looked at again as life changes. How often is agreed in the plan. It is not a published response time.",
+    text: "A plan is looked at again as life changes. How often is agreed with you. We do not publish a response time, because none has been confirmed.",
   },
 ];
 
@@ -38,9 +38,9 @@ export default function HowCareBeginsPage() {
       <header className="shell">
         <h1>How care begins</h1>
         <p className="w3-lede">
-          This is the way We3Care proposes to arrange support. It is a
-          conversation, then a judgement, then a plan. It is not a promise of
-          a time, a vacancy, or a worker already on the way.
+          This is how We3Care proposes to arrange support: a conversation, an
+          honest answer, and then a plan if we can help. It is not a promise
+          that a care worker can start on a particular date.
         </p>
       </header>
       <BrandFigure

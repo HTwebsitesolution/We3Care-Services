@@ -6,6 +6,8 @@ body[data-site="current"] {
   --font-warm: var(--font-warm-face), "Iowan Old Style", Palatino, "Palatino Linotype", serif;
   background: var(--ivory);
   color: var(--ink-warm);
+  font-size: 1.25rem;
+  line-height: 1.65;
 }
 
 body[data-site="current"] h1,
@@ -22,6 +24,7 @@ body[data-site="current"] h3 {
   font-weight: 600;
   color: var(--forest);
   letter-spacing: -0.025em;
+  line-height: 1.15;
   text-wrap: balance;
   overflow-wrap: normal;
   word-break: normal;
@@ -31,7 +34,7 @@ body[data-site="current"] h3 {
 body[data-site="current"] h1 {
   max-width: 16ch;
   font-size: clamp(2.7rem, 5vw, 4.4rem);
-  line-height: 1.02;
+  line-height: 1.08;
 }
 
 body[data-site="current"] h2 {
@@ -49,13 +52,20 @@ body[data-site="current"] :focus-visible {
   outline-offset: 3px;
 }
 
+body[data-site="current"] .w3-live :focus-visible,
+body[data-site="current"] .w3-respite :focus-visible,
+body[data-site="current"] .w3-button:focus-visible {
+  outline-color: var(--ivory);
+}
+
 .w3-preview {
   margin: 0;
   background: var(--sage);
   color: var(--ink-warm);
-  padding: 0.55rem 1rem;
+  padding: 0.7rem 1.25rem;
   text-align: center;
-  font-size: 0.98rem;
+  font-size: 1.0625rem;
+  line-height: 1.5;
 }
 
 .w3-header {
@@ -70,9 +80,9 @@ body[data-site="current"] :focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  min-height: 5.5rem;
-  padding-block: 0.45rem;
+  gap: 1rem 1.5rem;
+  min-height: 6.25rem;
+  padding-block: 0.55rem;
 }
 
 .w3-logo {
@@ -99,8 +109,15 @@ body[data-site="current"] :focus-visible {
 
 .w3-nav a {
   color: var(--ink-warm);
-  text-decoration: none;
-  font-size: 1.05rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  min-height: 3rem;
+  display: inline-flex;
+  align-items: center;
 }
 
 .w3-nav a.w3-button,
@@ -115,16 +132,20 @@ body[data-site="current"] :focus-visible {
 }
 
 .w3-nav a[aria-current="page"] {
-  text-decoration: underline;
-  text-underline-offset: 0.22em;
+  color: var(--forest);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.28em;
 }
 
 .w3-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  max-width: 100%;
   min-height: 3.25rem;
   padding: 0.7rem 1.2rem;
+  text-align: center;
+  white-space: normal;
   background: var(--forest);
   color: var(--ivory);
   border: 2px solid var(--forest);
@@ -144,7 +165,8 @@ body[data-site="current"] :focus-visible {
 }
 
 .w3-button:focus-visible,
-.w3-live a:focus-visible {
+.w3-live a:focus-visible,
+.w3-respite a:focus-visible {
   outline-color: var(--ivory);
 }
 
@@ -184,12 +206,13 @@ body[data-site="current"] :focus-visible {
   right: 1rem;
   bottom: 1rem;
   z-index: 2;
-  max-width: 16rem;
+  max-width: 18rem;
   margin: 0;
-  padding: 0.45rem 0.65rem;
+  padding: 0.55rem 0.7rem;
   background: var(--ivory);
   color: var(--ink-warm);
-  font-size: 0.92rem;
+  font-size: 1.0625rem;
+  line-height: 1.45;
   border-radius: 0.45rem;
 }
 
@@ -286,9 +309,10 @@ body[data-site="current"] :focus-visible {
 }
 
 .w3-lede {
-  max-width: 40rem;
-  margin-top: 0.8rem;
-  font-size: 1.2rem;
+  max-width: 38rem;
+  margin-top: 0.9rem;
+  font-size: 1.35rem;
+  line-height: 1.5;
 }
 
 .w3-feature,
@@ -327,9 +351,22 @@ body[data-site="current"] :focus-visible {
 .w3-special-figure figcaption,
 .w3-index-figure figcaption,
 .w3-journey-figure figcaption {
-  margin-top: 0.5rem;
-  max-width: 42rem;
-  font-size: 0.95rem;
+  margin-top: 0.55rem;
+  max-width: 40rem;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.w3-feature p,
+.w3-live p,
+.w3-night p,
+.w3-respite p,
+.w3-special p,
+.w3-begin p,
+.w3-prose p,
+.w3-paths p,
+.w3-audience-grid p {
+  max-width: 38rem;
 }
 
 .w3-feature a,
@@ -369,12 +406,15 @@ body[data-site="current"] :focus-visible {
   color: var(--ivory);
 }
 
-.w3-live h3,
-.w3-respite h3 {
+body[data-site="current"] .w3-live h2,
+body[data-site="current"] .w3-live h3,
+body[data-site="current"] .w3-respite h2,
+body[data-site="current"] .w3-respite h3 {
   color: var(--ivory);
 }
 
-.w3-live a {
+body[data-site="current"] .w3-live a,
+body[data-site="current"] .w3-respite a {
   color: var(--ivory);
   font-weight: 700;
   text-underline-offset: 0.22em;
@@ -490,6 +530,12 @@ body[data-site="current"] .w3-steps h2 {
   border-top: 1px solid var(--sage);
 }
 
+@media (max-width: 400px) {
+  .w3-index-list li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .w3-index-list h2 {
   font-size: clamp(1.7rem, 3vw, 2.5rem);
   max-width: none;
@@ -569,7 +615,64 @@ body[data-site="current"] .w3-steps h2 {
 
 .w3-contact-grid {
   align-items: start;
+  grid-template-columns: minmax(0, 1fr);
   padding-bottom: 4rem;
+}
+
+.w3-paths {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+  align-items: start;
+}
+
+body[data-site="current"] .w3-paths h2 {
+  font-size: 1.7rem;
+  line-height: 1.2;
+  max-width: none;
+}
+
+.w3-contact form {
+  max-width: 42rem;
+  margin-top: 1.6rem;
+}
+
+.w3-enquire {
+  background: color-mix(in srgb, var(--sage) 55%, var(--ivory));
+  padding-block: clamp(2.8rem, 6vw, 4.6rem);
+}
+
+.w3-enquire-grid {
+  align-items: start;
+  margin-top: 0;
+}
+
+body[data-site="current"] form {
+  gap: 1.2rem;
+}
+
+body[data-site="current"] label,
+body[data-site="current"] .hint,
+body[data-site="current"] .field-error,
+body[data-site="current"] .form-status {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+body[data-site="current"] input,
+body[data-site="current"] select,
+body[data-site="current"] textarea {
+  color: var(--ink-warm);
+  background: var(--ivory);
+  border: 2px solid var(--forest);
+  border-radius: 0.5rem;
+  min-height: 3.25rem;
+}
+
+body[data-site="current"] .w3-limit {
+  max-width: 38rem;
+  margin-top: 0.3rem;
+  padding-top: 0.9rem;
+  border-top: 2px solid var(--sage);
 }
 
 .w3-journey-page {
@@ -591,9 +694,26 @@ body[data-site="current"] .w3-steps h2 {
 
 .w3-footer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 0.6fr);
-  gap: 1.5rem 2rem;
+  grid-template-columns: 12rem minmax(0, 1.25fr) minmax(0, 0.8fr) minmax(0, 0.7fr);
+  gap: 1.6rem 2rem;
   align-items: start;
+}
+
+body[data-site="current"] .w3-footer h2 {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  max-width: none;
+  margin-bottom: 0.55rem;
+}
+
+.w3-footer-notes {
+  grid-column: 2 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.4rem 2rem;
+  margin-top: 0.4rem;
+  padding-top: 1.3rem;
+  border-top: 2px solid var(--sage);
 }
 
 .w3-footer-logo {
@@ -623,8 +743,10 @@ body[data-site="current"] .w3-steps h2 {
 
   .w3-nav {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 1.15rem;
+    justify-content: flex-end;
+    gap: 0.4rem 1.25rem;
   }
 }
 
@@ -634,7 +756,9 @@ body[data-site="current"] .w3-steps h2 {
   }
 
   .w3-nav {
-    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.35rem 0.9rem;
   }
 
   .w3-steps {
@@ -692,7 +816,7 @@ body[data-site="current"] .w3-steps h2 {
   }
 
   .w3-hero-figure img {
-    height: 13.5rem;
+    height: 11.5rem;
   }
 
   .w3-hero-figure figcaption {
@@ -720,8 +844,14 @@ body[data-site="current"] .w3-steps h2 {
   .w3-principle-grid,
   .w3-audience-grid,
   .w3-footer-grid,
+  .w3-footer-notes,
+  .w3-paths,
   .w3-steps {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .w3-footer-notes {
+    grid-column: auto;
   }
 
   .w3-feature-flip figure,

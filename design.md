@@ -1,6 +1,6 @@
 # We3Care Services — design
 
-Status: complete private preview, ready for visual evaluation and client approval. Not cleared for public launch. The earlier homepage remains at `/original`.
+Status: creative direction approved on 28 November 2026. A readability and contrast refinement followed that approval. Design acceptance is not permission to launch. The earlier homepage remains at `/original`.
 
 ## Who it is for
 

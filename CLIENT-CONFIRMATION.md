@@ -34,9 +34,15 @@ Questions still needed before anything below is published as fact. Checked 28 No
 18. Approve the privacy notice, retention, and the ICO registration position.
 19. Approve an accessibility contact. Until an email exists, the preview gives the postal address.
 
+## Design acceptance
+
+The creative direction of the current preview was approved on 28 November 2026. That acceptance covers the photography, typography, colour and brand. It is not permission to publish the site, to treat the illustrations as real, or to offer regulated care.
+
+A later refinement corrected low-contrast headings on the forest panels, enlarged body text and navigation for readability, and rewrote customer-facing sentences. The qualifications about registration, supported living, nights and clinical tasks remain.
+
 ## Launch requirements
 
-The preview must stay private until each of these is decided. `noindex` is not access protection.
+The preview must stay private until each of these is decided. `noindex` is not access protection. Design acceptance does not remove this block.
 
 - Confirm the company identity in question 1 may be published, and decide question 2 on naming any person.
 - Confirm CQC status, regulated activities, and the real visiting area. Do not publish another provider's registration.

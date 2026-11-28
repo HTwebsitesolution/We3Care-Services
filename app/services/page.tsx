@@ -16,10 +16,10 @@ export default function ServicesPage() {
       <header className="shell w3-index-head">
         <h1>Support shaped around home</h1>
         <p className="w3-lede">
-          Visiting care, someone living in, nights, respite, companionship, and
-          specialist support. Each one starts from the life already there.
-          Supported living is listed too, because it is often confused with
-          live-in care, and it is not confirmed.
+          Home care, live-in care, nights, respite, companionship and
+          specialist support. Each one starts from the life already being
+          lived. Supported living is listed separately, because it is often
+          confused with live-in care, and it is not confirmed.
         </p>
       </header>
       <BrandFigure
