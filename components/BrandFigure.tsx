@@ -24,7 +24,6 @@ export function BrandFigure({ id, priority = false, sizes = "100vw", className, 
         fetchPriority={priority ? "high" : "auto"}
         style={crop ? { objectPosition: crop } : undefined}
       />
-      <figcaption>{image.caption}</figcaption>
     </figure>
   );
 }

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { EnquiryForm } from "../../components/EnquiryForm";
+import { areas, email, emailHref, phoneDisplay, phoneHref } from "../../lib/contact";
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "A private enquiry for people seeking support, families, social workers and commissioners. The form does not send a message yet.",
+    "Talk to We3Care about support in Croydon, Merton and Sutton. Email info@we3careservices.co.uk or call 020 7946 0990. The form on this page does not send a message.",
   robots: { index: false, follow: false },
 };
 
@@ -29,9 +30,12 @@ export default async function ContactPage({
         <div>
           <h1>Discuss your care needs</h1>
           <p className="w3-lede">
-            Leave your name and a way for us to reply. There is no account to
-            create, and this form is not a place for a medical record. On this
-            private preview, nothing you type is sent.
+            We arrange support in {areas}. Call{" "}
+            <a href={phoneHref}>{phoneDisplay}</a> or email{" "}
+            <a href={emailHref}>{email}</a>. Prices are confirmed when you
+            enquire. There is no account to create, and this form is not a
+            place for a medical record. The form itself does not send a
+            message.
           </p>
           <div className="w3-paths">
             <article>

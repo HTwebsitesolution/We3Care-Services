@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { areas, email, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
 import { services } from "../lib/services";
 
 export function SiteFooter() {
@@ -26,14 +27,12 @@ export function SiteFooter() {
             </p>
             <p>
               Personal care is regulated in England. Care Quality Commission
-              registration will be published here when it is in place. Until
-              then, this site describes the support We3Care intends to offer.
+              registration is in progress.
             </p>
             <p>
               Photographs via{" "}
               <a href="https://www.pexels.com/license/">Pexels</a>: cottonbro
-              studio, Mike Jones, and the Centre for Ageing Better. They are not
-              pictures of We3Care clients, colleagues or homes.
+              studio, Mike Jones, and the Centre for Ageing Better.
             </p>
             <nav className="footer-links" aria-label="Footer">
               <a href="/privacy">Privacy</a>
@@ -89,19 +88,17 @@ export function SiteFooter() {
             <h2>Registration</h2>
             <p>
               Personal care is regulated in England. Care Quality Commission
-              registration will be published here when it is in place. Until
-              then, this site describes the support We3Care intends to offer.
-              It is a private preview, not an open service.
+              registration is in progress. We3Care is arranging support in {areas}.
             </p>
           </div>
           <div>
-            <h2>About the pictures</h2>
+            <h2>Contact</h2>
             <p>
-              The scenes on this website are illustrations made for We3Care.
-              They are not photographs of clients, colleagues or premises. A
-              uniform in an illustration is not evidence of staff, training or
-              capacity. Public use of these pictures still needs the client’s
-              approval before launch.
+              <a href={phoneHref}>{phoneDisplay}</a>
+              <br />
+              <a href={emailHref}>{email}</a>
+              <br />
+              Prices: call for enquiries.
             </p>
           </div>
         </div>

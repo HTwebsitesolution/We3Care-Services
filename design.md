@@ -44,13 +44,13 @@ Headings use a tighter line height and `text-wrap: balance`. The hero keeps the 
 
 The header is ivory, with the supplied lockup recolored so its near-white ground matches the page. The original logo files are unchanged. Navigation is About, Services, How care begins, Contact, and the primary action. On a narrow screen the links sit behind a Menu button. Escape closes it. The current page is underlined.
 
-A sage bar above the header says this is a private preview, that registration and a public contact route are still being confirmed, and that the form does not send an enquiry.
+A sage bar above the header says CQC registration is in progress, gives the email and temporary phone number, and says the form does not send an enquiry.
 
-The footer carries the full logo, the Companies House identity, the CQC sentence, and the illustration disclosure.
+The footer carries the full logo, the Companies House identity, the area, and the contact details. The illustration captions have been removed. The pictures are approved for the site.
 
 ## Photography
 
-Five coordinated illustrations, supplied in `brand-imagery`, are the only scenes on the current site. They are not photographs of We3Care clients, colleagues, or premises. Uniforms drawn into three of them are not evidence of staff, training, or capacity. Each figure has a caption that says so. Public use still needs the client's approval.
+Five coordinated illustrations, supplied in `brand-imagery`, are the scenes on the current site. Public use, including the drawn uniforms, was approved on 28 November 2026. The disclaimer captions have been removed. Alt text still describes each scene.
 
 Placement:
 

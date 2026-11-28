@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BrandFigure } from "../components/BrandFigure";
 import { EnquiryForm } from "../components/EnquiryForm";
+import { email, phoneDisplay } from "../lib/contact";
 
 export default function HomePage() {
   return (
@@ -216,8 +217,9 @@ export default function HomePage() {
           <div>
             <h2 id="enquire-title">Discuss your care needs</h2>
             <p>
-              Leave your name and a way for us to reply. There is no account
-              to create. On this private preview, nothing you type is sent.
+              Leave your name and a way for us to reply, or email {email}, or
+              call {phoneDisplay}. There is no account to create. This form
+              does not send a message.
             </p>
           </div>
           <EnquiryForm />

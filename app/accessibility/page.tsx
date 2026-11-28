@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { email, emailHref } from "../../lib/contact";
 
 export const metadata: Metadata = {
   title: "Accessibility",
@@ -20,14 +21,13 @@ export default function AccessibilityPage() {
         for reduced motion.
       </p>
       <p>
-        An easy-read version is not available yet. The pictures are
-        illustrations. Each one has a description in the text, and a caption
-        that says it is not a We3Care client, colleague or home.
+        An easy-read version is not available yet. Pictures include a written
+        description.
       </p>
       <p>
-        Until an email address is published, write about a barrier to: We3Care
-        Services Limited, Suite 132, Challenge House, 616 Mitcham Road,
-        Croydon, CR0 3AA.
+        If something on this website gets in your way, email{" "}
+        <a href={emailHref}>{email}</a> or write to We3Care Services Limited,
+        Suite 132, Challenge House, 616 Mitcham Road, Croydon, CR0 3AA.
       </p>
     </main>
   );

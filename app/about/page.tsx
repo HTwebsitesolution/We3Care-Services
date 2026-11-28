@@ -22,24 +22,21 @@ export default function AboutPage() {
       <div className="shell w3-about-grid">
         <div className="w3-prose">
           <p>
-            We3Care is a new company. This website is a private preview of the
-            support it intends to offer: home care, live-in care, respite,
-            night care, companionship, and specialist support. The company
-            facts beside this page come from Companies House. They are not a
-            care licence, a rating, or a history of visits.
+            We3Care supports people at home in Croydon, Merton and Sutton.
+            The care we are preparing includes home care, live-in care,
+            respite, night care, companionship and specialist support. The
+            company facts beside this page come from Companies House. They
+            are not a care licence, a rating, or a history of visits.
           </p>
           <p>
             Personal care in England is regulated. Care Quality Commission
-            registration will be published here when it is in place. Until
-            then, these pages describe an intention. They are not an open,
-            registered service.
+            registration is in progress. Until that registration is complete,
+            these pages describe the support We3Care intends to offer.
           </p>
           <p>
-            You will not find testimonials, star ratings, years of experience
-            or a list of staff. None have been supplied, and none will be
-            invented. The people in the pictures are illustrations. A logo on
-            a shirt in those pictures is part of the drawing, not evidence of
-            a current team.
+            Testimonials will be added when we have permission to publish
+            them. Staff profiles are not included yet. Prices are confirmed
+            when you call or enquire.
           </p>
           <p>
             <Link className="w3-button" href="/contact">

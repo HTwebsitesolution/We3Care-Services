@@ -2,7 +2,7 @@
 
 Checked 28 November 2026. Masters in `brand-imagery` were not edited. The website uses WebP derivatives in `public/images/brand`. The supplied logo PNG was not overwritten. Ivory header and footer crops are new files.
 
-These scenes are illustrations made for We3Care. They are not photographs of clients, colleagues, or premises. A uniform in an illustration is not evidence of current staff, training, or capacity. Public use is a launch requirement and is not yet approved.
+Public use of these five scenes, including the drawn uniforms, was approved on 28 November 2026. The disclaimer captions have been removed. Alt text still describes what is in each picture.
 
 ## Illustrations
 
@@ -28,19 +28,11 @@ Independent Living is a garden with a wheelchair user and a raised bed. It is no
 | Companionship | Home feature and the companionship page | `center 40%` on the service page |
 | Planning Together | Home journey and How care begins | `center 35%` on the home, `center 40%` on the journey page |
 
-On a narrow screen the hero image is 13.5rem tall and the caption sits under it, so the headline and the primary button remain on the first phone screen.
+On a narrow screen the hero image is 11.5rem tall, so the headline and the primary button remain on the first phone screen.
 
 ## Captions
 
-Images without a drawn uniform:
-
-> Illustration, not a We3Care client, colleague or home.
-
-Images with a drawn uniform:
-
-> Illustration, not a We3Care client, colleague or home. The uniform is drawn for this scene. It is not evidence of current staff.
-
-The same distinction is in the footer and in the privacy note. Alt text describes the scene. It does not name anyone as a client or a colleague.
+The disclaimer captions were removed on 28 November 2026, when public use was approved. Alt text still describes the scene.
 
 ## Logo
 

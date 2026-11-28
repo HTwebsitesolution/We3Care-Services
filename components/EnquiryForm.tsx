@@ -2,6 +2,7 @@
 
 import { FormEvent, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import { email, phoneDisplay } from "../lib/contact";
 
 type Errors = {
   name?: string;
@@ -27,13 +28,13 @@ export function EnquiryForm({ initialRole = "" }: { initialRole?: string }) {
   function validate(form: HTMLFormElement) {
     const data = new FormData(form);
     const name = String(data.get("name") ?? "").trim();
-    const email = String(data.get("email") ?? "").trim();
+    const emailAddress = String(data.get("email") ?? "").trim();
     const telephone = String(data.get("telephone") ?? "").trim();
     const role = String(data.get("role") ?? "").trim();
     const nextErrors: Errors = {};
 
     if (!name) nextErrors.name = "Enter your name.";
-    if (!email && !telephone) {
+    if (!emailAddress && !telephone) {
       nextErrors.contact = "Add an email address or a telephone number.";
     }
     if (!role) nextErrors.role = "Tell us who is enquiring.";
@@ -45,7 +46,7 @@ export function EnquiryForm({ initialRole = "" }: { initialRole?: string }) {
     }
 
     setStatus(
-      "Nothing was sent. This preview has no secure delivery address yet, so your enquiry stayed in this browser. When We3Care confirms an address, the form will send only these contact details.",
+      `Nothing was sent from this form. Email ${email} or call ${phoneDisplay} and we can take it from there.`,
     );
   }
 

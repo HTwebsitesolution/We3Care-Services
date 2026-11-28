@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { email, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
 
 const currentLinks = [
   { href: "/about", label: "About" },
@@ -38,8 +39,9 @@ export function SiteHeader() {
     return (
       <>
         <p className="w3-preview" role="note">
-          Private preview. Registration and a public contact route are still
-          being confirmed, and this form does not send an enquiry.
+          CQC registration is in progress. Email <a href={emailHref}>{email}</a> or
+          call <a href={phoneHref}>{phoneDisplay}</a>. This form does not send
+          an enquiry.
         </p>
         <header className="w3-header">
           <div className="shell w3-header-bar">

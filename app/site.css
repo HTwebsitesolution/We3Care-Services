@@ -1,9 +1,10 @@
 /* hallmark: theme custom · idea "Your life. Your choices. Care that respects both." · vibe "ivory room, one forest authority, gold as a short rule" · brand We3Care · faces Fraunces / Atkinson Hyperlegible */
-/* critique: the logo green stays, so the suggested #104B35 is not used beside the mark; gold is never text */
+/* critique: the logo green stays, so the suggested #104B35 is not used beside the mark; logo gold is a fill only, and headings use a deeper gold that clears contrast */
 /* waive: the logo file carries the promise with middle dots and SERVICES in capitals. The interface writes the three words as sentences. */
 
 body[data-site="current"] {
   --font-warm: var(--font-warm-face), "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  --gold-ink: #6b4e16;
   background: var(--ivory);
   color: var(--ink-warm);
   font-size: 1.25rem;
@@ -53,9 +54,19 @@ body[data-site="current"] :focus-visible {
 }
 
 body[data-site="current"] .w3-live :focus-visible,
-body[data-site="current"] .w3-respite :focus-visible,
-body[data-site="current"] .w3-button:focus-visible {
+body[data-site="current"] .w3-respite :focus-visible {
   outline-color: var(--ivory);
+}
+
+body[data-site="current"] .w3-principle-grid h3,
+body[data-site="current"] .w3-audience-grid h3,
+body[data-site="current"] .w3-feature h3,
+body[data-site="current"] .w3-night h3,
+body[data-site="current"] .w3-paths h2,
+body[data-site="current"] .w3-steps h2,
+body[data-site="current"] .w3-index-list h2,
+body[data-site="current"] .w3-index-list h2 a {
+  color: var(--gold-ink);
 }
 
 .w3-preview {
@@ -68,12 +79,17 @@ body[data-site="current"] .w3-button:focus-visible {
   line-height: 1.5;
 }
 
+.w3-preview a {
+  color: var(--ink-warm);
+  font-weight: 700;
+}
+
 .w3-header {
   position: sticky;
   top: 0;
   z-index: 6;
   background: var(--ivory);
-  border-bottom: 2px solid var(--forest);
+  border-bottom: 2px solid var(--gold);
 }
 
 .w3-header-bar {
@@ -121,8 +137,11 @@ body[data-site="current"] .w3-button:focus-visible {
 }
 
 .w3-nav a.w3-button,
-.w3-nav a.w3-button:hover {
-  color: var(--ivory);
+.w3-nav a.w3-button:hover,
+.w3-nav a.w3-button:active {
+  color: var(--ink-warm);
+  background: var(--gold);
+  border-color: var(--gold);
   text-decoration: none;
 }
 
@@ -132,7 +151,8 @@ body[data-site="current"] .w3-button:focus-visible {
 }
 
 .w3-nav a[aria-current="page"] {
-  color: var(--forest);
+  color: var(--gold-ink);
+  text-decoration-color: var(--gold);
   text-decoration-thickness: 3px;
   text-underline-offset: 0.28em;
 }
@@ -146,25 +166,24 @@ body[data-site="current"] .w3-button:focus-visible {
   padding: 0.7rem 1.2rem;
   text-align: center;
   white-space: normal;
-  background: var(--forest);
-  color: var(--ivory);
-  border: 2px solid var(--forest);
+  background: var(--gold);
+  color: var(--ink-warm);
+  border: 2px solid var(--gold);
   border-radius: 0.7rem;
   text-decoration: none;
   font-weight: 700;
   cursor: pointer;
-  transition: background-color 160ms ease, border-color 160ms ease;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 180ms ease;
 }
 
 .w3-button:hover,
 .w3-button:active {
-  background: var(--forest-deep);
-  border-color: var(--forest-deep);
-  color: var(--ivory);
+  background: #c4922a;
+  border-color: #c4922a;
+  color: var(--ink-warm);
   text-decoration: none;
 }
 
-.w3-button:focus-visible,
 .w3-live a:focus-visible,
 .w3-respite a:focus-visible {
   outline-color: var(--ivory);
@@ -479,7 +498,7 @@ body[data-site="current"] .w3-respite a {
 }
 
 .w3-steps li {
-  border-top: 3px solid var(--forest);
+  border-top: 3px solid var(--gold);
   padding-top: 0.7rem;
 }
 
@@ -688,7 +707,7 @@ body[data-site="current"] .w3-limit {
 .w3-footer {
   background: var(--ivory);
   color: var(--ink-warm);
-  border-top: 3px solid var(--forest);
+  border-top: 3px solid var(--gold);
   padding-block: 2.4rem 2rem;
 }
 
@@ -796,7 +815,7 @@ body[data-site="current"] .w3-footer h2 {
     z-index: 7;
     background: var(--ivory);
     padding: 0.4rem 1rem 1rem;
-    border-bottom: 3px solid var(--forest);
+    border-bottom: 3px solid var(--gold);
   }
 
   .w3-nav[data-open] a {
@@ -871,5 +890,168 @@ body[data-site="current"] .w3-footer h2 {
   .w3-live,
   .w3-night {
     border-radius: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes w3-rise {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes w3-photo {
+    from {
+      opacity: 0;
+      transform: scale(1.045);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes w3-rule {
+    from {
+      transform: scaleX(0);
+    }
+
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes w3-menu {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  body[data-site="current"] .w3-hero-figure img {
+    animation: w3-photo 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  body[data-site="current"] .w3-hero h1 {
+    animation: w3-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  body[data-site="current"] .w3-hero h1::after {
+    transform-origin: left center;
+    animation: w3-rule 0.55s 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  body[data-site="current"] .w3-hero-copy > p {
+    animation: w3-rise 0.8s 0.14s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  body[data-site="current"] .w3-hero-actions {
+    animation: w3-rise 0.8s 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  body[data-site="current"] .will-rise {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  body[data-site="current"] .will-rise.is-in {
+    opacity: 1;
+    transform: none;
+    animation: w3-rise 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  body[data-site="current"] .w3-nav[data-open] {
+    animation: w3-menu 0.24s ease both;
+  }
+
+  body[data-site="current"] .w3-button {
+    transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  }
+
+  body[data-site="current"] .w3-nav a:not(.w3-button),
+  body[data-site="current"] .w3-text-link,
+  body[data-site="current"] .w3-footer a {
+    transition: color 180ms ease;
+  }
+
+  body[data-site="current"] .w3-feature figure,
+  body[data-site="current"] .w3-begin figure,
+  body[data-site="current"] .w3-service-figure,
+  body[data-site="current"] .w3-special-figure,
+  body[data-site="current"] .w3-index-figure,
+  body[data-site="current"] .w3-journey-figure {
+    overflow: hidden;
+    border-radius: 1rem;
+  }
+
+  body[data-site="current"] .w3-feature img,
+  body[data-site="current"] .w3-begin img,
+  body[data-site="current"] .w3-service-figure img,
+  body[data-site="current"] .w3-special-figure img,
+  body[data-site="current"] .w3-index-figure img,
+  body[data-site="current"] .w3-journey-figure img {
+    transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  body[data-site="current"] input,
+  body[data-site="current"] select,
+  body[data-site="current"] textarea {
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+
+  body[data-site="current"] input:focus-visible,
+  body[data-site="current"] select:focus-visible,
+  body[data-site="current"] textarea:focus-visible {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--sage) 75%, var(--forest));
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body[data-site="current"] .w3-button:hover {
+    transform: translateY(-2px);
+  }
+
+  body[data-site="current"] .w3-feature:hover img,
+  body[data-site="current"] .w3-begin:hover img,
+  body[data-site="current"] .w3-service-figure:hover img,
+  body[data-site="current"] .w3-special:hover img,
+  body[data-site="current"] .w3-index-figure:hover img,
+  body[data-site="current"] .w3-journey-figure:hover img {
+    transform: scale(1.025);
+  }
+
+  body[data-site="current"] .w3-principle-grid article,
+  body[data-site="current"] .w3-audience-grid article,
+  body[data-site="current"] .w3-paths article,
+  body[data-site="current"] .w3-live,
+  body[data-site="current"] .w3-night {
+    transition: transform 220ms ease;
+  }
+
+  body[data-site="current"] .w3-principle-grid article:hover,
+  body[data-site="current"] .w3-audience-grid article:hover,
+  body[data-site="current"] .w3-paths article:hover,
+  body[data-site="current"] .w3-live:hover,
+  body[data-site="current"] .w3-night:hover {
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-site="current"] .will-rise {
+    opacity: 1;
+    transform: none;
   }
 }

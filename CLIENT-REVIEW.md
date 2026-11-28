@@ -27,12 +27,12 @@ Approving the look does not approve publication, regulated care, or the illustra
 ## Launch checklist
 
 - Confirm the Companies House identity may be published, and whether any person is named.
-- Confirm CQC status, the activities to be registered, and the real visiting area.
+- CQC registration is in progress. Regulated activities are still to be confirmed. Visiting area is Croydon, Merton and Sutton.
 - Confirm which services are actually offered. Supported living is not live-in care and is not confirmed. Nights, medication, catheter care and end-of-life support stay qualified until the wording is approved.
-- Approve public use of the five illustrations, including the drawn uniforms. They are not photographs of clients, colleagues or premises, and a uniform is not evidence of staff.
-- Supply a telephone number and email only if they may be published.
-- Name where enquiries are delivered, the privacy contact, and the ICO position. Until then the form must not send.
-- Do not add testimonials, prices, response times, staff profiles, years of experience or client numbers unless they are supplied.
+- The five illustrations, including the drawn uniforms, were approved for the website on 28 November 2026. The disclaimer captions have been removed. The pictures are not labelled as named clients or colleagues.
+- Email info@we3careservices.co.uk is published. The telephone number 020 7946 0990 is a temporary example and must be replaced before launch.
+- Privacy contact is info@we3careservices.co.uk. ICO registration is still not confirmed. The on-site form must keep saying that nothing was sent.
+- Prices are “call for enquiries”. Testimonials will be added later. Staff profiles are not included yet. Do not invent response times, years of experience, or client numbers.
 - Remove the preview bar and the noindex rule only after the items above. A public address still needs real access control if the preview must stay private.
 
 ## Hallmark exceptions

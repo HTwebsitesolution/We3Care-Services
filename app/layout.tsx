@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Atkinson_Hyperlegible, Fraunces, Piazzolla } from "next/font/google";
 import { SiteFooter } from "../components/SiteFooter";
 import { SiteHeader } from "../components/SiteHeader";
+import { MotionRoot } from "../components/MotionRoot";
 import { SiteScope } from "../components/SiteScope";
 import "./globals.css";
 import "./site.css";
@@ -44,6 +45,7 @@ export default function RootLayout({
     <html lang="en-GB" className={`${display.variable} ${warm.variable} ${body.variable}`}>
       <body>
         <SiteScope />
+        <MotionRoot />
         <a className="skip" href="#content">
           Skip to content
         </a>
