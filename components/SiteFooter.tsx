@@ -106,6 +106,14 @@ export function SiteFooter() {
           </div>
         </div>
       </div>
+      <div className="shell">
+        <p className="w3-legal">
+          © 2026 We3Care Services. All rights reserved. Website by{" "}
+          <a href="https://htwebsolution.com" rel="noopener noreferrer">
+            HT Web Solution
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
