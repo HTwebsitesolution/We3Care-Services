@@ -38,7 +38,7 @@ Measured contrast on the rendered homepage: body 12.56:1, forest heading on ivor
 
 Display: Fraunces, 500 to 700. Body and controls: Atkinson Hyperlegible, 400 and 700, at 18px. Both are free to use. Piazzolla remains only on `/original`.
 
-Headings use a tighter line height and `text-wrap: balance`. The hero keeps the three lines, with a gold rule under the third. The interface does not repeat Support · Empower · Thrive as a slogan. Those middle dots exist in the logo file.
+Headings use a tighter line height and `text-wrap: balance`. The hero keeps the three lines. The third line is italic, the way a closing phrase sits on [Inspired by Nicola](https://www.inspiredbynicola.co.uk/). The interface does not repeat Support · Empower · Thrive as a slogan. Those middle dots exist in the logo file.
 
 ## Chrome
 
@@ -54,7 +54,7 @@ Five coordinated illustrations, supplied in `brand-imagery`, are the scenes on t
 
 Placement:
 
-- Human Connection is the homepage hero. The quiet space is on the left and the two people are on the right. An ivory scrim keeps the forest headline readable.
+- Human Connection is the homepage photograph, set beside the headline rather than underneath it. The quiet space stays on the left of the picture and the two people stay on the right. A row of the other four scenes sits under that opening, in the spirit of the picture rail on Inspired by Nicola and the calm first screen on [Pilates Barn](https://www.pilates-barn.co.uk/). Their colours, photographs, and wording are not used.
 - Everyday Independence is home care.
 - Independent Living is specialist support and the services index. It is a British garden, not a street outing.
 - Meaningful Companionship is companionship.

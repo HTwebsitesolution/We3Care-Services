@@ -2,43 +2,68 @@ import Link from "next/link";
 import { BrandFigure } from "../components/BrandFigure";
 import { EnquiryForm } from "../components/EnquiryForm";
 import { WhatsAppLink } from "../components/WhatsAppLink";
-import { email, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
+import { brand } from "../lib/brand";
+import { areas, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
+
+const scenes = [
+  { href: "/services/home-care", label: "Home care", image: brand["everyday-independence"], crop: "center 32%" },
+  { href: "/services/companionship", label: "Companionship", image: brand.companionship, crop: "center 42%" },
+  { href: "/services/specialist-support", label: "Specialist support", image: brand["independent-living"], crop: "28% center" },
+  { href: "/how-care-begins", label: "How care begins", image: brand["planning-together"], crop: "center 35%" },
+] as const;
 
 export default function HomePage() {
   return (
     <main id="content">
       <section className="w3-hero" aria-labelledby="hero-title">
-        <BrandFigure
-          id="human-connection"
-          priority
-          className="w3-hero-figure"
-          sizes="100vw"
-          crop="72% 42%"
-        />
-        <div className="w3-hero-scrim" aria-hidden="true" />
-        <div className="shell w3-hero-copy">
-          <h1 id="hero-title">
-            Your life.
-            <span>Your choices.</span>
-            <span className="w3-hero-resolve">Care that respects both.</span>
-          </h1>
-          <p>Support at home for the day you already have, arranged with you.</p>
-          <div className="w3-hero-actions">
-            <a className="w3-button" href="#enquiry">
-              Discuss your care needs
-            </a>
-            <Link className="w3-text-link" href="/services">
-              Explore our services
-            </Link>
+        <div className="shell w3-hero-stage">
+          <div className="w3-hero-copy">
+            <p className="w3-place">{areas}</p>
+            <h1 id="hero-title">
+              Your life.
+              <span>Your choices.</span>
+              <span className="w3-hero-resolve">Care that respects both.</span>
+            </h1>
+            <p>Support at home for the day you already have, arranged with you.</p>
+            <div className="w3-hero-actions">
+              <a className="w3-button" href="#enquiry">
+                Discuss your care needs
+              </a>
+              <Link className="w3-button w3-button-quiet" href="/services">
+                Explore our services
+              </Link>
+            </div>
           </div>
+          <BrandFigure
+            id="human-connection"
+            priority
+            className="w3-hero-figure"
+            sizes="(min-width: 860px) 48vw, 100vw"
+            crop="72% 42%"
+          />
         </div>
       </section>
+      <nav className="shell w3-rail" aria-label="Scenes">
+        {scenes.map((scene) => (
+          <a key={scene.href} href={scene.href}>
+            <img
+              src={scene.image.src}
+              alt=""
+              width={scene.image.width}
+              height={scene.image.height}
+              style={{ objectPosition: scene.crop }}
+            />
+            <span>{scene.label}</span>
+          </a>
+        ))}
+      </nav>
 
       <section className="w3-principles" aria-labelledby="home-principles">
         <div className="shell">
           <h2 id="home-principles">Our promise to you</h2>
           <div className="w3-principle-grid">
             <article>
+              <p className="w3-num" aria-hidden="true">I</p>
               <h3>Support</h3>
               <p>
                 Help with the day you already live. Getting up, a meal, the
@@ -46,6 +71,7 @@ export default function HomePage() {
               </p>
             </article>
             <article>
+              <p className="w3-num" aria-hidden="true">II</p>
               <h3>Empower</h3>
               <p>
                 You keep the choices. The time you get up, the people you see,
@@ -53,6 +79,7 @@ export default function HomePage() {
               </p>
             </article>
             <article>
+              <p className="w3-num" aria-hidden="true">III</p>
               <h3>Thrive</h3>
               <p>
                 Care is also company. A conversation, a game, a garden, a
@@ -64,7 +91,7 @@ export default function HomePage() {
       </section>
 
       <section className="w3-band" id="services" aria-labelledby="home-services">
-        <div className="shell">
+        <div className="shell w3-on-scroll">
           <h2 id="home-services">Care that comes to the home</h2>
           <p className="w3-lede">
             Six kinds of support, and a clear difference between live-in care
@@ -218,11 +245,14 @@ export default function HomePage() {
           <div>
             <h2 id="enquire-title">Discuss your care needs</h2>
             <p>
-              Leave your name and a way for us to reply, email{" "}
-              <a href={emailHref}>{email}</a>, call{" "}
-              <a href={phoneHref}>{phoneDisplay}</a>, or <WhatsAppLink>message us on WhatsApp</WhatsAppLink>.
-              There is no account to create. This form does not send a message.
+              Call, send a WhatsApp message, or email. There is no account to
+              create. This form does not send a message.
             </p>
+            <div className="w3-reach">
+              <a href={phoneHref}>Call {phoneDisplay}</a>
+              <WhatsAppLink>WhatsApp</WhatsAppLink>
+              <a href={emailHref}>Email</a>
+            </div>
           </div>
           <EnquiryForm />
         </div>

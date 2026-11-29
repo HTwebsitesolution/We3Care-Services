@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
 const selector = [
-  ".w3-principles",
   ".w3-feature",
   ".w3-pair",
   ".w3-respite",
@@ -61,9 +60,44 @@ export function MotionRoot() {
       for (const node of waiting) node.classList.add("is-in");
     }, 2500);
 
+    const gated = [...document.querySelectorAll<HTMLElement>(".w3-principles, .w3-on-scroll")];
+    let scrolled = false;
+    const release = (node: HTMLElement) => {
+      node.classList.add("is-in");
+      held.unobserve(node);
+    };
+    const held = new IntersectionObserver(
+      (entries) => {
+        if (!scrolled) return;
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          release(entry.target as HTMLElement);
+        }
+      },
+      { threshold: 0.45 },
+    );
+    const onScroll = () => {
+      if (window.scrollY < 24) return;
+      scrolled = true;
+      const line = window.innerHeight * 0.78;
+      for (const node of gated) {
+        if (node.classList.contains("is-in")) continue;
+        if (node.getBoundingClientRect().top < line) release(node);
+      }
+    };
+
+    for (const node of gated) {
+      node.classList.remove("is-in");
+      node.classList.add("will-rise");
+      held.observe(node);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+
     return () => {
       window.clearTimeout(reveal);
       seen.disconnect();
+      held.disconnect();
+      window.removeEventListener("scroll", onScroll);
     };
   }, [pathname]);
 
