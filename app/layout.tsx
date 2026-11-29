@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Atkinson_Hyperlegible, Fraunces, Piazzolla } from "next/font/google";
 import { SiteFooter } from "../components/SiteFooter";
 import { SiteHeader } from "../components/SiteHeader";
+import { CornerDock } from "../components/CornerDock";
 import { MotionRoot } from "../components/MotionRoot";
 import { SiteScope } from "../components/SiteScope";
 import "./globals.css";
@@ -52,6 +53,7 @@ export default function RootLayout({
         <SiteHeader />
         {children}
         <SiteFooter />
+        <CornerDock />
       </body>
     </html>
   );

@@ -756,7 +756,112 @@ body[data-site="current"] .w3-limit {
   background: var(--ivory);
   color: var(--ink-warm);
   border-top: 3px solid var(--gold);
-  padding-block: 2.4rem 2rem;
+  padding-block: 2.4rem 6.5rem;
+}
+
+.w3-dock {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+
+.w3-dock-top,
+.w3-dock-chat {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  min-height: 3.5rem;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--forest);
+  box-shadow: 0 0.45rem 1.1rem color-mix(in srgb, var(--forest) 22%, transparent);
+}
+
+.w3-dock-top svg,
+.w3-dock-chat svg {
+  width: 1.55rem;
+  height: 1.55rem;
+  display: block;
+}
+
+.w3-dock-top {
+  background: var(--ivory);
+  color: var(--forest);
+  cursor: pointer;
+}
+
+.w3-dock-chat {
+  background: var(--forest);
+  color: var(--ivory);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.w3-dock-panel {
+  width: min(22rem, calc(100vw - 2rem));
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.05rem 1.1rem 0.7rem;
+  background: var(--ivory);
+  color: var(--ink-warm);
+  border: 2px solid var(--forest);
+  border-radius: 1.25rem;
+  box-shadow: 0 0.45rem 1.1rem color-mix(in srgb, var(--forest) 22%, transparent);
+}
+
+.w3-dock-panel p {
+  margin: 0;
+}
+
+.w3-dock-title {
+  color: var(--forest);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.w3-dock-panel a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  background: var(--forest);
+  color: var(--ivory);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.w3-dock-close {
+  justify-self: start;
+  min-height: 3.25rem;
+  padding: 0.4rem 0.15rem;
+  border: 0;
+  background: transparent;
+  color: var(--forest);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+
+body[data-site="current"] .w3-dock-chat:focus-visible,
+body[data-site="current"] .w3-dock-panel a:focus-visible {
+  outline-color: var(--ivory);
+}
+
+body[data-site="current"] .w3-dock-panel a:focus-visible {
+  outline-offset: 3px;
 }
 
 .w3-footer-grid {
