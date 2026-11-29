@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { WhatsAppLink } from "./WhatsAppLink";
 import { areas, email, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
 import { services } from "../lib/services";
 
@@ -95,6 +96,8 @@ export function SiteFooter() {
             <h2>Contact</h2>
             <p>
               <a href={phoneHref}>{phoneDisplay}</a>
+              <br />
+              <WhatsAppLink />
               <br />
               <a href={emailHref}>{email}</a>
               <br />

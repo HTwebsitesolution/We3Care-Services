@@ -2,6 +2,7 @@
 
 import { FormEvent, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import { WhatsAppLink } from "./WhatsAppLink";
 import { email, phoneDisplay } from "../lib/contact";
 
 type Errors = {
@@ -45,9 +46,7 @@ export function EnquiryForm({ initialRole = "" }: { initialRole?: string }) {
       return;
     }
 
-    setStatus(
-      `Nothing was sent from this form. Email ${email} or call ${phoneDisplay} and we can take it from there.`,
-    );
+    setStatus("held");
   }
 
   return (
@@ -110,7 +109,8 @@ export function EnquiryForm({ initialRole = "" }: { initialRole?: string }) {
       </button>
       {status ? (
         <p className="form-status" role="status">
-          {status}
+          Nothing was sent from this form. Email {email}, call {phoneDisplay}, or{" "}
+          <WhatsAppLink>message us on WhatsApp</WhatsAppLink>.
         </p>
       ) : null}
     </form>

@@ -44,7 +44,7 @@ Headings use a tighter line height and `text-wrap: balance`. The hero keeps the 
 
 The header is ivory, with the supplied lockup recolored so its near-white ground matches the page. The original logo files are unchanged. Navigation is About, Services, How care begins, Contact, and the primary action. On a narrow screen the links sit behind a Menu button. Escape closes it. The current page is underlined.
 
-A sage bar above the header says CQC registration is in progress, gives the email and temporary phone number, and says the form does not send an enquiry.
+A sage bar above the header says CQC registration is in progress, gives the email, phone number and WhatsApp link, and says the form does not send an enquiry.
 
 The footer carries the full logo, the Companies House identity, the area, and the contact details. The illustration captions have been removed. The pictures are approved for the site.
 

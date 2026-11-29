@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { BrandFigure } from "../components/BrandFigure";
 import { EnquiryForm } from "../components/EnquiryForm";
-import { email, phoneDisplay } from "../lib/contact";
+import { WhatsAppLink } from "../components/WhatsAppLink";
+import { email, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
 
 export default function HomePage() {
   return (
@@ -217,9 +218,10 @@ export default function HomePage() {
           <div>
             <h2 id="enquire-title">Discuss your care needs</h2>
             <p>
-              Leave your name and a way for us to reply, or email {email}, or
-              call {phoneDisplay}. There is no account to create. This form
-              does not send a message.
+              Leave your name and a way for us to reply, email{" "}
+              <a href={emailHref}>{email}</a>, call{" "}
+              <a href={phoneHref}>{phoneDisplay}</a>, or <WhatsAppLink>message us on WhatsApp</WhatsAppLink>.
+              There is no account to create. This form does not send a message.
             </p>
           </div>
           <EnquiryForm />

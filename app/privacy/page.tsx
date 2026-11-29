@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WhatsAppLink } from "../../components/WhatsAppLink";
 import { email, emailHref, phoneDisplay, phoneHref } from "../../lib/contact";
 
 export const metadata: Metadata = {
@@ -18,7 +19,9 @@ export default function PrivacyPage() {
       <p>
         The enquiry form on this website does not send messages. What you type
         stays in your browser. To contact We3Care, email{" "}
-        <a href={emailHref}>{email}</a> or call <a href={phoneHref}>{phoneDisplay}</a>.
+        <a href={emailHref}>{email}</a>, call <a href={phoneHref}>{phoneDisplay}</a>, or{" "}
+        <WhatsAppLink>message us on WhatsApp</WhatsAppLink>. A WhatsApp message
+        leaves this website, and WhatsApp then handles that conversation.
       </p>
       <p>
         If you use the form, it asks only for a name, a way to reply, who is

@@ -30,7 +30,7 @@ Approving the look does not approve publication, regulated care, or the illustra
 - CQC registration is in progress. Regulated activities are still to be confirmed. Visiting area is Croydon, Merton and Sutton.
 - Confirm which services are actually offered. Supported living is not live-in care and is not confirmed. Nights, medication, catheter care and end-of-life support stay qualified until the wording is approved.
 - The five illustrations, including the drawn uniforms, were approved for the website on 28 November 2026. The disclaimer captions have been removed. The pictures are not labelled as named clients or colleagues.
-- Email info@we3careservices.co.uk is published. The telephone number 020 7946 0990 is a temporary example and must be replaced before launch.
+- Email info@we3careservices.co.uk, telephone 07956 639842, and WhatsApp on that number are published. The on-site form still does not send.
 - Privacy contact is info@we3careservices.co.uk. ICO registration is still not confirmed. The on-site form must keep saying that nothing was sent.
 - Prices are “call for enquiries”. Testimonials will be added later. Staff profiles are not included yet. Do not invent response times, years of experience, or client numbers.
 - Remove the preview bar and the noindex rule only after the items above. A public address still needs real access control if the preview must stay private.

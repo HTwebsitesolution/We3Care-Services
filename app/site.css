@@ -84,6 +84,10 @@ body[data-site="current"] .w3-index-list h2 a {
   font-weight: 700;
 }
 
+body[data-site="current"] a[href^="tel:"] {
+  white-space: nowrap;
+}
+
 .w3-header {
   position: sticky;
   top: 0;

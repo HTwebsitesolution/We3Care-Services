@@ -7,8 +7,8 @@ Questions still needed before anything below is published as fact. Checked 28 No
 1. Confirm the public name is We3Care Services Limited, company number 17554343, registered office Suite 132, Challenge House, 616 Mitcham Road, Croydon, CR0 3AA. Companies House lists that entity as active, incorporated 31 October 2026, SIC 86900. Source: https://find-and-update.company-information.service.gov.uk/company/17554343
 2. Companies House lists Christine King as director, appointed 31 October 2026. Should any named person appear on the site?
 3. Is there any trading name, group company, or remaining connection with the name used in the source document that the site should mention or avoid?
-4. Telephone: still to be confirmed. Until then the site shows 020 7946 0990. That is an Ofcom reserved London number for examples, not a We3Care line, and it must be replaced before anyone relies on it. Email approved for publication: info@we3careservices.co.uk.
-5. The published route is the email address and the temporary phone number. The on-site form still does not send a message. Privacy contact: info@we3careservices.co.uk.
+4. Telephone approved for publication on 29 November 2026: 07956 639842 (+44 7956 639842). The same number is the WhatsApp contact. Email approved for publication: info@we3careservices.co.uk.
+5. The published route is info@we3careservices.co.uk, 07956 639842, and WhatsApp on that number. The on-site form still does not send a message. Privacy contact: info@we3careservices.co.uk. A WhatsApp message leaves this website.
 
 ## Regulation
 
@@ -47,7 +47,7 @@ The preview must stay private until each of these is decided. `noindex` is not a
 - Confirm the company identity in question 1 may be published, and decide question 2 on naming any person.
 - CQC registration is in progress. Do not publish a rating or another provider's registration. Regulated activities are still to be confirmed.
 - Visiting area is Croydon, Merton and Sutton. Supported living is still not confirmed. Nights, medication, catheter care, and end-of-life support stay qualified until the wording is approved.
-- The five illustrations and the drawn uniforms are approved. Replace the temporary phone number 020 7946 0990 with the real We3Care number before launch.
+- The five illustrations and the drawn uniforms are approved. The published telephone number is 07956 639842.
 - Email info@we3careservices.co.uk may be published. The on-site form still does not send.
 - Privacy contact is info@we3careservices.co.uk. ICO registration is still not confirmed. The on-site form must keep saying that nothing was sent until a secure delivery route exists.
 - Do not add testimonials, prices, response times, staff profiles, years of experience, or client numbers unless you supply them.

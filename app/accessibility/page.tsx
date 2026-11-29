@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { WhatsAppLink } from "../../components/WhatsAppLink";
 import { email, emailHref } from "../../lib/contact";
 
 export const metadata: Metadata = {
@@ -26,7 +27,7 @@ export default function AccessibilityPage() {
       </p>
       <p>
         If something on this website gets in your way, email{" "}
-        <a href={emailHref}>{email}</a> or write to We3Care Services Limited,
+        <a href={emailHref}>{email}</a>, <WhatsAppLink>message us on WhatsApp</WhatsAppLink>, or write to We3Care Services Limited,
         Suite 132, Challenge House, 616 Mitcham Road, Croydon, CR0 3AA.
       </p>
     </main>

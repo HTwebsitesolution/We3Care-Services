@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { WhatsAppLink } from "./WhatsAppLink";
 import { email, emailHref, phoneDisplay, phoneHref } from "../lib/contact";
 
 const currentLinks = [
@@ -39,9 +40,9 @@ export function SiteHeader() {
     return (
       <>
         <p className="w3-preview" role="note">
-          CQC registration is in progress. Email <a href={emailHref}>{email}</a> or
-          call <a href={phoneHref}>{phoneDisplay}</a>. This form does not send
-          an enquiry.
+          CQC registration is in progress. Email <a href={emailHref}>{email}</a>,
+          call <a href={phoneHref}>{phoneDisplay}</a>, or <WhatsAppLink>message us on WhatsApp</WhatsAppLink>.
+          This form does not send an enquiry.
         </p>
         <header className="w3-header">
           <div className="shell w3-header-bar">
