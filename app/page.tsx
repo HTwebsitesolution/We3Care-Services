@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandFigure } from "../components/BrandFigure";
+import { RespiteMedia } from "../components/RespiteMedia";
 import { EnquiryForm } from "../components/EnquiryForm";
 import { WhatsAppLink } from "../components/WhatsAppLink";
 import { brand } from "../lib/brand";
@@ -142,6 +143,7 @@ export default function HomePage() {
           </article>
         </div>
         <article className="w3-respite">
+          <RespiteMedia />
           <div className="shell">
             <h3>Respite</h3>
             <p>
