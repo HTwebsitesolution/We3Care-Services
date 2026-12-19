@@ -234,11 +234,13 @@ body[data-site="current"] a[href^="tel:"] {
   box-shadow: 0 1.25rem 2.4rem color-mix(in srgb, var(--forest) 16%, transparent);
 }
 
-.w3-hero-figure img {
+.w3-hero-figure video {
+  display: block;
   width: 100%;
   height: min(32rem, 62vh);
   max-width: none;
   object-fit: cover;
+  object-position: 72% 42%;
 }
 
 .w3-hero-copy {
@@ -1035,7 +1037,7 @@ body[data-site="current"] .w3-footer h2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .w3-hero-figure img {
+  .w3-hero-figure video {
     height: 13rem;
   }
 
@@ -1131,7 +1133,7 @@ body[data-site="current"] .w3-footer h2 {
     }
   }
 
-  body[data-site="current"] .w3-hero-figure img {
+  body[data-site="current"] .w3-hero-figure video {
     animation: w3-photo 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 

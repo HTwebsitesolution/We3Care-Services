@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandFigure } from "../components/BrandFigure";
+import { HeroMedia } from "../components/HeroMedia";
 import { RespiteMedia } from "../components/RespiteMedia";
 import { EnquiryForm } from "../components/EnquiryForm";
 import { WhatsAppLink } from "../components/WhatsAppLink";
@@ -35,13 +36,7 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <BrandFigure
-            id="human-connection"
-            priority
-            className="w3-hero-figure"
-            sizes="(min-width: 860px) 48vw, 100vw"
-            crop="72% 42%"
-          />
+          <HeroMedia />
         </div>
       </section>
       <nav className="shell w3-rail" aria-label="Scenes">
